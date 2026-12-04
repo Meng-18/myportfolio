@@ -1,0 +1,38 @@
+.list-bar li a {
+    color: #000000;
+    text-decoration: none;
+    position: relative;
+}
+
+.list-bar li a::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #d97706;
+    bottom: -5px;
+    left: 0;
+    transform: scale(0);
+    transform-origin: center;
+    transition: transform 0.3s ease;
+}
+
+.list-bar li a:hover {
+    color: #d97706;
+}
+
+.list-bar li a:hover::after {
+    transform: scale(1);
+}
+
+.dark .list-bar li a {
+    color: white;
+}
+
+.dark .list-bar li a:hover {
+    color: #fbbf24;
+}
+
+.dark .list-bar li a::after {
+    background-color: #fbbf24;
+}

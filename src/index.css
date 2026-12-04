@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: monospace, Arial, sans-serif;
+}
+
+/* Global background */
+body {
+    background-color: #ffffff;
+}
+
+/* Global links */
+a {
+    text-decoration: none;
+}
