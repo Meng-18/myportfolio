@@ -100,7 +100,7 @@ function Navbar({ darkMode, toggleTheme }) {
             </li>
             <li>
               <a href="#contact" onClick={closeMenu}>
-                Get Touch
+                Get In Touch
               </a>
             </li>
           </ul>
@@ -125,8 +125,8 @@ function Navbar({ darkMode, toggleTheme }) {
 
         <div className="flex items-center gap-3 h-16">
           <ThemeToggle darkMode={darkMode} toggleTheme={toggleTheme} />
-          <button className="cursor-pointer w-30 h-10 hidden md:flex items-center justify-center rounded-2xl transition-colors duration-700 hover:bg-gray-900 hover:text-white dark:hover:text-black dark:hover:bg-mauve-100">
-            Get Touch
+          <button className="text-sm cursor-pointer w-30 h-10 hidden md:flex items-center justify-center rounded-2xl transition-colors duration-700 hover:bg-gray-900 hover:text-white dark:hover:text-black dark:hover:bg-mauve-100">
+            Get In Touch
           </button>
         </div>
       </div>

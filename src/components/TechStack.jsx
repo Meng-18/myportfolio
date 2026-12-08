@@ -5,7 +5,7 @@ function TechStack() {
       {/* Technology stack */}
       <label
         htmlFor="#tech-stack"
-        className="text-lg pb-3 md:text-xl mb-0 md:mb-3 px-15 md:px-40 flex justify-start"
+        className="text-lg pt-10 pb-3 md:text-xl mb-0 md:mb-3 px-15 md:px-40 flex justify-start"
       >
         Technology Stack
       </label>

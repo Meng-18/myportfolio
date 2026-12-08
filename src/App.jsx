@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import Aos from "aos";
 import "aos/dist/aos.css";
+import About from "./pages/About";
 
 function App() {
   // Load saved theme from localStorage
@@ -22,10 +23,10 @@ function App() {
 
   return (
     <div className={darkMode ? "dark" : ""}>
-      <div className="min-h-screen bg-white text-black dark:bg-[#212529] dark:text-white transition-colors duration-300">
+      <div className="scroll-smooth min-h-screen bg-white text-black dark:bg-[#212529] dark:text-white transition-colors duration-300">
         <Navbar darkMode={darkMode} toggleTheme={toggleTheme} />
-
         <Home />
+        <About/>
       </div>
     </div>
   );
