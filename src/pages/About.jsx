@@ -72,22 +72,15 @@ function Intro() {
       aria-labelledby="about-title"
       className="scroll-mt-20 pt-16 pb-10"
     >
-      <div className="flex flex-col md:flex-row items-center md:items-start gap-10 md:gap-16">
-        <div data-aos="fade-right" data-aos-duration="1200">
-          <img
-            src={myPic}
-            alt={`Portrait of ${intro.name}`}
-            className="w-45 rounded-4xl md:w-2xs"
-          />
-        </div>
-
-        <div data-aos="fade-left" className="w-full max-w-xl">
-          <h1
-            id="about-title"
-            className="font-poppins font-bold text-2xl md:text-4xl mb-2"
-          >
-            About <span className={`${ACCENT} font-extrabold`}>{intro.nickname}</span>
-          </h1>
+      <div className="flex flex-col md:flex-row items-center justify-between md:items-start gap-10 md:gap-16">
+        <h1
+          id="about-title"
+          className="font-poppins font-bold text-2xl md:text-4xl mb-2"
+        >
+          About{" "}
+          <span className={`${ACCENT} font-extrabold`}>{intro.nickname}</span>
+        </h1>
+        <div data-aos="fade-left" className="w-full max-w-xl md:px-5">
           <p className="mb-6 md:text-xl">{intro.roles.join(" / ")}</p>
 
           <div className="space-y-4 leading-relaxed">

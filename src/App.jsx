@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import Aos from "aos";
 import "aos/dist/aos.css";
 import About from "./pages/About";
+import Footer from "./components/Footer";
 
 function App() {
   // Load saved theme from localStorage
@@ -27,6 +28,7 @@ function App() {
         <Navbar darkMode={darkMode} toggleTheme={toggleTheme} />
         <Home />
         <About/>
+        <Footer/>
       </div>
     </div>
   );
