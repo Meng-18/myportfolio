@@ -14,16 +14,16 @@ export const intro = {
     { label: "Studying", value: "MIS at SETEC Institute" },
     { label: "Focus", value: "Web and Flutter development" },
   ],
-  interests: [
-    "Music",
-    "Games",
-    "Photography",
-    "Design",
-    "Traveling",
-  ],
+  interests: ["Music", "Games", "Photography", "Design", "Traveling"],
 };
 
 export const education = [
+  {
+    school: "Borey Vichea School",
+    degree: "High School (BacII)",
+    period: "2023",
+    courses: [],
+  },
   {
     school: "SETEC Institute",
     degree: "Management Information Systems (MIS)",

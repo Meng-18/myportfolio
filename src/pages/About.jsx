@@ -75,6 +75,7 @@ function Intro() {
       <div className="flex flex-col md:flex-row items-center justify-between md:items-start gap-10 md:gap-16">
         <h1
           id="about-title"
+          data-aos="fade-right"
           className="font-poppins font-bold text-2xl md:text-4xl mb-2"
         >
           About{" "}
